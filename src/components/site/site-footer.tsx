@@ -103,6 +103,8 @@ export default function SiteFooter() {
             © {new Date().getFullYear()} XMEL Automations. All rights reserved.
             <span className="mx-2" aria-hidden="true">·</span>
             <a href="/privacy" className="hover:text-[var(--gold)] transition-colors">Privacy</a>
+            <span className="mx-2" aria-hidden="true">·</span>
+            <a href="/terms" className="hover:text-[var(--gold)] transition-colors">Terms</a>
           </span>
           <span>Serving clients in the United States and India.</span>
         </div>

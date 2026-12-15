@@ -22,7 +22,8 @@ const PAGES: { path: string; lastmod: string; homepage?: boolean }[] = [
   { path: "/about", lastmod: "2026-09-22" },
   { path: "/contact", lastmod: "2026-09-22" },
   { path: "/inspiration", lastmod: "2026-09-26" },
-  { path: "/privacy", lastmod: "2026-10-08" },
+  { path: "/privacy", lastmod: "2026-12-15" },
+  { path: "/terms", lastmod: "2026-12-15" },
   ...INDUSTRIES.map((i) => ({ path: `/for/${i.slug}`, lastmod: "2026-09-28" })),
 ];
 
