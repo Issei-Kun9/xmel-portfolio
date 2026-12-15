@@ -8,14 +8,14 @@ export const metadata: Metadata = pageMetadata({
   path: "/privacy",
   title: "Privacy Policy | XMEL Automations",
   description:
-    "How XMEL Automations collects, uses and protects personal information across xmelautomations.xyz, its offer pages and its ads — and how to access or delete yours.",
+    "How XMEL Automations collects, uses and protects personal information across xmelautomations.xyz, its offer pages, its ads and the apps you connect with Google or other accounts — and how to access or delete yours.",
 });
 
 /**
  * Written to match what the site actually does. If a tracker, form service or
  * ad platform is added or removed, update the relevant section and UPDATED.
  */
-const UPDATED = "8 October 2026";
+const UPDATED = "15 December 2026";
 
 export default function PrivacyPage() {
   return (
@@ -35,7 +35,8 @@ export default function PrivacyPage() {
             XMEL Automations (&ldquo;XMEL&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) builds AI lead-response
             systems, websites and SEO for businesses in the United States, India and the UAE. This policy covers{" "}
             <strong>xmelautomations.xyz</strong>, our offer pages (including sites.xmelautomations.xyz and
-            pro.xmelautomations.xyz), and the ads and lead forms we run on platforms such as LinkedIn. XMEL is
+            pro.xmelautomations.xyz), the ads and lead forms we run on platforms such as LinkedIn, and the apps and
+            integrations that ask you to sign in with Google or another account (&ldquo;connected apps&rdquo;). XMEL is
             responsible for the personal information described here. You can reach us at{" "}
             <MailtoLink email={CONTACT_EMAIL} /> or on WhatsApp at {PHONE_DISPLAY}.
           </p>
@@ -86,6 +87,58 @@ export default function PrivacyPage() {
               LinkedIn&apos;s privacy policy
             </a>
             .
+          </p>
+
+          <h2>Signing in with Google and other connected accounts</h2>
+          <p>
+            Some of our apps and automations ask you to connect an account, such as your Google account, so they can
+            work on your behalf: for example, to read your calendar availability and book appointments with your
+            leads, to send follow-up emails you have approved, or to log enquiries to a spreadsheet you own. You
+            connect an account through the provider&apos;s own sign-in screen (OAuth). We never see or store your
+            password.
+          </p>
+          <p>
+            <strong>What we access.</strong> The provider&apos;s consent screen lists exactly what each app asks
+            for before you agree. Typically that is your name, email address and profile picture to identify you,
+            plus only the data needed for the feature you turned on, such as the calendar events, emails or
+            spreadsheet rows that the automation reads or writes. We ask for the narrowest access that lets the
+            feature work.
+          </p>
+          <p>
+            <strong>How we use it.</strong> We use data from a connected account only to provide and improve the
+            features you can see and use in that app. We do not use it for advertising, we do not sell it, and we
+            do not use it to build a profile of you.
+          </p>
+          <p>
+            <strong>Google user data.</strong> Our use and transfer of information received from Google APIs to
+            any other app will adhere to the{" "}
+            <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
+              Google API Services User Data Policy
+            </a>
+            , including the Limited Use requirements. In particular:
+          </p>
+          <ul>
+            <li>we use Google user data only to provide or improve the user-facing features of the app you connected;</li>
+            <li>we do not transfer it to others except as needed to provide those features, to comply with the law, or as part of a merger or acquisition with your notice;</li>
+            <li>we do not use or transfer it to serve ads, including retargeting or personalised advertising;</li>
+            <li>we do not sell it, or use it to determine creditworthiness or for lending;</li>
+            <li>
+              people at XMEL do not read it unless you ask us to (for example, to fix a problem with your account),
+              it is needed for security or to investigate abuse, it is required by law, or it has been aggregated
+              and anonymised for internal operations;
+            </li>
+            <li>we do not use Google user data to develop, improve or train generalised AI or machine-learning models.</li>
+          </ul>
+          <p>
+            <strong>Storage and deletion.</strong> Access tokens and any data we keep from a connected account are
+            stored encrypted and only for as long as the connection is active. You can disconnect at any time from
+            your{" "}
+            <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">
+              Google Account connections page
+            </a>{" "}
+            (or the equivalent page of the other provider), or by emailing <MailtoLink email={CONTACT_EMAIL} />.
+            When you disconnect or ask us to, we delete the tokens straight away and the data we stored from that
+            account within 30 days, unless the law requires us to keep it.
           </p>
 
           <h2>How we use it</h2>
