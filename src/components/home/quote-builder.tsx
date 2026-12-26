@@ -40,7 +40,7 @@ export default function QuoteBuilder({ market }: { market: Market }) {
   const all3 = chosen.length === 3;
   const summary = chosen.map((o) => `${o.group}: ${o.id}`).join(", ");
 
-  const message = `Hi Yashwardhan, I built a plan on your site: ${summary || "not sure yet"}. Can we talk?`;
+  const message = `Hi YC, I built a plan on your site: ${summary || "not sure yet"}. Can we talk?`;
   const cta =
     cfg.primaryCta.kind === "whatsapp"
       ? { href: whatsappHref(message), label: "Send this plan on WhatsApp", external: true }

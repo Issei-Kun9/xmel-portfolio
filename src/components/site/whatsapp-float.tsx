@@ -14,7 +14,7 @@ export default function WhatsappFloat() {
   if (pathname === "/thank-you") return null;
   // The market homes are prerendered at /m/us and /m/in behind "/" and "/in".
   const page = /^\/(in|m\/(us|in))?$/.test(pathname) ? "home" :pathname.replace(/^\//, "").replace(/-/g, " ");
-  const href = whatsappHref(`Hi Yashwardhan, I was on the XMEL ${page} page and have a question.`);
+  const href = whatsappHref(`Hi YC, I was on the XMEL ${page} page and have a question.`);
 
   return (
     <a

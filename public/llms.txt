@@ -4,7 +4,7 @@
 
 XMEL Automations designs, builds, and deploys AI-powered systems that eliminate manual bottlenecks in lead response, customer communication, and operational workflows. We use GPT-4o-mini, Twilio, Vapi, ElevenLabs, and n8n to create autonomous systems that respond instantly, 24/7. We also build websites and run SEO for the same small and local businesses.
 
-Founded by Yashwardhan Chauhan, based in India, serving real estate and home-service businesses in the United States and India.
+Founded by YC, based in India, serving real estate and home-service businesses in the United States and India.
 
 ## Pricing
 
@@ -56,7 +56,7 @@ Every build starts with a 14-day pilot on the client's real leads; if it does no
 
 ## Company
 
-- [About](https://xmelautomations.xyz/about): About XMEL Automations and founder Yashwardhan Chauhan.
+- [About](https://xmelautomations.xyz/about): About XMEL Automations and founder YC.
 - [Contact](https://xmelautomations.xyz/contact): Get in touch for AI automation projects.
 - [LinkedIn](https://www.linkedin.com/in/yashwardhan-chauhan-075684414/): Professional profile and updates.
 - [Instagram](https://www.instagram.com/yashwardhan.ai/): Behind-the-scenes and project updates.

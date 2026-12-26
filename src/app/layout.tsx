@@ -45,8 +45,8 @@ export const metadata: Metadata = {
   description:
     "AI that replies to every new lead in under 60 seconds, qualifies it and books the appointment, 24/7 — for real estate and home-service businesses in the US and India.",
   applicationName: "XMEL Automations",
-  authors: [{ name: "Yashwardhan Chauhan", url: "https://xmelautomations.xyz/about" }],
-  creator: "Yashwardhan Chauhan",
+  authors: [{ name: "YC", url: "https://xmelautomations.xyz/about" }],
+  creator: "YC",
   publisher: "XMEL Automations",
   formatDetection: { telephone: false, email: false, address: false },
   openGraph: {

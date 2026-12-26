@@ -75,7 +75,7 @@ export type MarketConfig = {
 };
 
 const WHATSAPP_PREFILL =
-  "Hi Yashwardhan, I saw XMEL Automations and want to know how the AI lead responder would work for my business.";
+  "Hi YC, I saw XMEL Automations and want to know how the AI lead responder would work for my business.";
 
 const US_FEATURES_STARTER = [
   "Replies to every new lead by text within 60 seconds, 24/7",

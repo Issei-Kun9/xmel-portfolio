@@ -43,7 +43,7 @@ export default function SiteFooter() {
           <a href="/#book" data-cta="book" data-cta-location="footer" className="inline-flex items-center gap-2 h-11 px-5 rounded-xl bg-[var(--gold)] text-[var(--ink)] text-[14px] font-semibold hover:brightness-110">
             <CalendarDays className="h-4 w-4" aria-hidden="true" /> Book a 15-min call
           </a>
-          <a href={whatsappHref("Hi Yashwardhan, I found XMEL and have a question.")} target="_blank" rel="noopener noreferrer" data-cta="whatsapp" data-cta-location="footer" className="inline-flex items-center h-11 px-5 rounded-xl border border-[var(--border-strong)] text-[14px] font-semibold hover:border-[var(--gold)] hover:text-[var(--gold)]">
+          <a href={whatsappHref("Hi YC, I found XMEL and have a question.")} target="_blank" rel="noopener noreferrer" data-cta="whatsapp" data-cta-location="footer" className="inline-flex items-center h-11 px-5 rounded-xl border border-[var(--border-strong)] text-[14px] font-semibold hover:border-[var(--gold)] hover:text-[var(--gold)]">
             WhatsApp {PHONE_DISPLAY}
           </a>
         </div>

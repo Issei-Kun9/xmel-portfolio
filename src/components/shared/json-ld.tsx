@@ -112,7 +112,7 @@ const graph = schemaGraph([
   } as unknown as SchemaObject,
   person({
     "@id": `${siteUrl}/#founder`,
-    name: "Yashwardhan Chauhan",
+    name: "YC",
     url: `${siteUrl}/about`,
     jobTitle: "AI Automation Engineer & Founder",
     worksFor: {

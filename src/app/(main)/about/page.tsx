@@ -6,9 +6,9 @@ import { CtaBand, PageHero } from "@/components/kit/kit";
 
 export const metadata: Metadata = pageMetadata({
   path: "/about",
-  title: "About XMEL Automations — Founder Yashwardhan Chauhan",
+  title: "About XMEL Automations — Founder YC",
   description:
-    "Meet Yashwardhan Chauhan, the engineer behind XMEL Automations, building AI lead-response systems for real estate and home services in the US and India.",
+    "Meet YC, the engineer behind XMEL Automations, building AI lead-response systems for real estate and home services in the US and India.",
 });
 
 const jsonLd = {
@@ -18,7 +18,7 @@ const jsonLd = {
   url: "https://xmelautomations.xyz/about",
   name: "About XMEL Automations",
   description:
-    "XMEL Automations is an AI automation company founded by Yashwardhan Chauhan — building autonomous lead response systems, AI voice agents, and n8n workflow automations for real estate agents and home services contractors.",
+    "XMEL Automations is an AI automation company founded by YC — building autonomous lead response systems, AI voice agents, and n8n workflow automations for real estate agents and home services contractors.",
   isPartOf: { "@id": "https://xmelautomations.xyz/#website" },
   publisher: { "@id": "https://xmelautomations.xyz/#organization" },
   about: { "@id": "https://xmelautomations.xyz/#organization" },
@@ -38,7 +38,7 @@ export default function AboutPage() {
           eyebrow="About"
           title="About XMEL Automations."
           italic="One builder."
-          lede="XMEL Automations is an AI automation company founded by Yashwardhan Chauhan. We build AI lead-response systems, voice agents, websites and SEO for real estate agents, home services contractors and local businesses in the US and India."
+          lede="XMEL Automations is an AI automation company founded by YC. We build AI lead-response systems, voice agents, websites and SEO for real estate agents, home services contractors and local businesses in the US and India."
           proof={["Founder-built, founder-supported", "US & India", "Replies within 24 hours"]}
           visual={<FounderCard />}
         />

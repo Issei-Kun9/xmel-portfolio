@@ -33,7 +33,7 @@ export default function TermsPage() {
           <h2>Who we are and what these terms cover</h2>
           <p>
             These terms are an agreement between you and XMEL Automations (&ldquo;XMEL&rdquo;, &ldquo;we&rdquo;,
-            &ldquo;us&rdquo;), run by Yashwardhan Chauhan in India. They cover <strong>xmelautomations.xyz</strong>{" "}
+            &ldquo;us&rdquo;), run by YC in India. They cover <strong>xmelautomations.xyz</strong>{" "}
             and its offer pages, the apps and integrations we provide (including any that ask you to sign in with
             Google or another account), and the AI automation, website and SEO services we deliver. By using the
             site, connecting an account, or accepting a quote from us, you agree to these terms. If you are
@@ -177,7 +177,7 @@ export default function TermsPage() {
 
           <h2>Contact</h2>
           <p>
-            Questions about these terms? Contact Yashwardhan Chauhan at <MailtoLink email={CONTACT_EMAIL} /> or on
+            Questions about these terms? Contact YC at <MailtoLink email={CONTACT_EMAIL} /> or on
             WhatsApp at {PHONE_DISPLAY}.
           </p>
         </div>
