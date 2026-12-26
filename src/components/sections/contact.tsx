@@ -165,7 +165,7 @@ export default function Contact() {
         <aside className="space-y-4">
           <p className="text-[13px] font-semibold uppercase tracking-[0.12em] text-[var(--accent)]">Prefer something faster?</p>
           <a
-            href={whatsappHref("Hi Yashwardhan, I'd like to talk about my business.")}
+            href={whatsappHref("Hi YC, I'd like to talk about my business.")}
             target="_blank"
             rel="noopener noreferrer"
             data-cta="whatsapp"

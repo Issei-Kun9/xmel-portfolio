@@ -27,7 +27,7 @@ export default function RoiCalculatorPage() {
     },
     author: {
       "@type": "Person",
-      name: "Yashwardhan Chauhan",
+      name: "YC",
       url: "https://www.linkedin.com/in/yashwardhan-chauhan-075684414/",
     },
     publisher: {

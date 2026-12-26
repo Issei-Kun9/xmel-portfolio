@@ -15,6 +15,6 @@ export default async function Image({ params }: { params: Promise<{ slug: string
   return renderOg({
     eyebrow: post ? `${CATEGORY_LABELS[post.category]} · Guide` : "Blog",
     title: post?.title ?? "XMEL Automations blog",
-    footer: post ? `By Yashwardhan Chauhan · ${post.readTime}` : undefined,
+    footer: post ? `By YC · ${post.readTime}` : undefined,
   });
 }

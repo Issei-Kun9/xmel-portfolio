@@ -15,9 +15,9 @@ export function FounderCard() {
       <div className="overflow-hidden rounded-[28px] border border-[rgba(201,168,106,0.45)] bg-[#141417] shadow-[0_50px_100px_-40px_rgba(0,0,0,0.9)]">
         {PHOTO ? (
           // eslint-disable-next-line @next/next/no-img-element -- local portrait, sized by the card
-          <img src={`/${PHOTO}`} alt="Yashwardhan Chauhan, founder of XMEL Automations" className="aspect-[4/5] w-full object-cover" />
+          <img src={`/${PHOTO}`} alt="YC, founder of XMEL Automations" className="aspect-[4/5] w-full object-cover" />
         ) : (
-          <div className="relative grid aspect-[4/5] place-items-center overflow-hidden" role="img" aria-label="Yashwardhan Chauhan monogram">
+          <div className="relative grid aspect-[4/5] place-items-center overflow-hidden" role="img" aria-label="YC monogram">
             <span aria-hidden="true" className="absolute inset-[10%] rounded-full border border-[rgba(201,168,106,0.25)]" />
             <span aria-hidden="true" className="absolute inset-[20%] rounded-full border border-dashed border-[rgba(201,168,106,0.2)]" />
             <span aria-hidden="true" className="font-display text-[120px] leading-none italic text-[var(--gold)]">YC</span>
@@ -26,10 +26,10 @@ export function FounderCard() {
         )}
         <figcaption className="flex items-center justify-between gap-4 border-t border-[rgba(245,240,230,0.1)] p-5">
           <span>
-            <span className="block font-display text-[20px] text-[var(--ivory)]">Yashwardhan Chauhan</span>
+            <span className="block font-display text-[20px] text-[var(--ivory)]">YC</span>
             <span className="block text-[13px] text-[rgba(245,240,230,0.65)]">Founder &amp; engineer · India, working with the US &amp; India</span>
           </span>
-          <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" aria-label="Yashwardhan on LinkedIn" className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-[rgba(201,168,106,0.4)] text-[var(--gold)] hover:bg-[var(--gold)] hover:text-[var(--ink)] transition-colors">
+          <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" aria-label="YC on LinkedIn" className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-[rgba(201,168,106,0.4)] text-[var(--gold)] hover:bg-[var(--gold)] hover:text-[var(--ink)] transition-colors">
             <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
             </svg>
@@ -62,7 +62,7 @@ export default function About() {
           <div>
             <p className="text-[13px] font-semibold uppercase tracking-[0.12em] text-[var(--accent)]">The founder</p>
             <h2 className="mt-3 font-display text-[clamp(32px,4.6vw,54px)] font-medium leading-[1.04] tracking-[-0.02em] text-[var(--text-primary)]">
-              Hi, I&apos;m Yashwardhan. <span className="italic text-[var(--accent)]">I build every system myself.</span>
+              Hi, I&apos;m YC. <span className="italic text-[var(--accent)]">I build every system myself.</span>
             </h2>
             <div className="mt-6 space-y-4 text-[17px] leading-relaxed text-[var(--text-secondary)]">
               <p>

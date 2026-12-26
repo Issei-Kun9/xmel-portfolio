@@ -263,7 +263,7 @@ export default function PrivacyPage() {
 
           <h2>Contact and grievances</h2>
           <p>
-            For any privacy question or request, or to raise a grievance, contact Yashwardhan Chauhan, founder of
+            For any privacy question or request, or to raise a grievance, contact YC, founder of
             XMEL Automations, at <MailtoLink email={CONTACT_EMAIL} /> or on WhatsApp at {PHONE_DISPLAY}.
           </p>
         </div>

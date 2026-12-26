@@ -74,7 +74,7 @@ export default function ThankYouPage() {
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
           <a
-            href={whatsappHref("Hi Yashwardhan, I just sent a message through the XMEL site.")}
+            href={whatsappHref("Hi YC, I just sent a message through the XMEL site.")}
             target="_blank"
             rel="noopener noreferrer"
             data-cta="whatsapp"

@@ -38,7 +38,7 @@ export type ServiceMarketConfig = {
 };
 
 const WEBSITE_DEV_PREFILL =
-  "Hi Yashwardhan, I'd like a website built for my business. Can you tell me more?";
+  "Hi YC, I'd like a website built for my business. Can you tell me more?";
 
 export const WEBSITE_DEV: Record<Market, ServiceMarketConfig> = {
   us: {
@@ -142,7 +142,7 @@ export const WEBSITE_DEV: Record<Market, ServiceMarketConfig> = {
 };
 
 const SEO_PREFILL =
-  "Hi Yashwardhan, I'd like to talk about SEO for my business. Can you tell me more?";
+  "Hi YC, I'd like to talk about SEO for my business. Can you tell me more?";
 
 export const SEO_SERVICE: Record<Market, ServiceMarketConfig> = {
   us: {

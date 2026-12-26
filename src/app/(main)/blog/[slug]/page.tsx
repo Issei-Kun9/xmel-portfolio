@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${metaTitle} | XMEL`,
     description: post.description,
-    authors: [{ name: "Yashwardhan Chauhan", url: "https://xmelautomations.xyz/about" }],
+    authors: [{ name: "YC", url: "https://xmelautomations.xyz/about" }],
     alternates: { canonical: url },
     openGraph: {
       title: metaTitle,
@@ -115,7 +115,7 @@ export default async function BlogPost({ params }: Props) {
     author: {
       "@type": "Person",
       "@id": "https://xmelautomations.xyz/#founder",
-      name: "Yashwardhan Chauhan",
+      name: "YC",
       url: "https://xmelautomations.xyz/about",
       sameAs: ["https://www.linkedin.com/in/yashwardhan-chauhan-075684414/"],
     },
@@ -155,7 +155,7 @@ export default async function BlogPost({ params }: Props) {
                   </span>
                   <div className="text-[14px] leading-tight">
                     <a href="/about" rel="author" className="inline-block py-1 font-semibold text-[var(--ivory)] hover:text-[var(--gold)]">
-                      Yashwardhan Chauhan
+                      YC
                     </a>
                     <div className="mt-0.5 text-[var(--text-tertiary)]">
                       <time dateTime={post.date}>{fmtDate(post.date)}</time>
@@ -194,7 +194,7 @@ export default async function BlogPost({ params }: Props) {
                   YC
                 </span>
                 <div>
-                  <p className="text-[16px] font-semibold text-[var(--text-primary)]">Written by Yashwardhan Chauhan</p>
+                  <p className="text-[16px] font-semibold text-[var(--text-primary)]">Written by YC</p>
                   <p className="mt-1 text-[15px] leading-relaxed text-[var(--text-secondary)]">
                     Founder of XMEL Automations. I build AI lead-response systems, websites and SEO for businesses in the US and India, and
                     write up what works.
